@@ -396,7 +396,7 @@
         "summary": "Error"
       },
       "mandatoryFieldsError": {
-        "detail": "Some required fields are missing. Review the nodes and complete all required fields before submitting.",
+        "detail": "Some required fields are missing. Review the nodes and complete all required fields before saving.",
         "summary": "Error"
       },
       "nodeDeleted": {
